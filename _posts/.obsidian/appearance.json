@@ -3,5 +3,6 @@
   "interfaceFontFamily": "Lora",
   "baseFontSize": 16,
   "accentColor": "",
-  "textFontFamily": "Gelasio"
+  "textFontFamily": "Gelasio",
+  "showRibbon": false
 }

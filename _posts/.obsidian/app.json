@@ -6,6 +6,5 @@
   "strictLineBreaks": true,
   "spellcheck": true,
   "promptDelete": false,
-  "showIndentGuide": false,
-  "showRibbon": false
+  "showIndentGuide": false
 }
